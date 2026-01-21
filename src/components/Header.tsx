@@ -48,7 +48,7 @@ const Header = () => {
             </span>
           </div>
 
-          {/* Desktop Navigation */}
+          {/* Desktop Navigationsss */}
           <nav className="hidden lg:flex items-center gap-8">
             <button
               onClick={() => scrollToSection("services")}
